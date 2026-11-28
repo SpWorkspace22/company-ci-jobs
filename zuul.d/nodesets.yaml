@@ -1,0 +1,59 @@
+# ============================================================
+# Node.js worker
+# ============================================================
+
+- nodeset:
+    name: company-nodejs-nodeset
+    nodes:
+      - name: nodejs-worker
+        label: company-nodejs-worker
+
+# ============================================================
+# Java worker
+# ============================================================
+
+- nodeset:
+    name: company-java-nodeset
+    nodes:
+      - name: java-worker
+        label: company-java-worker
+
+# ============================================================
+# Python worker
+# ============================================================
+
+- nodeset:
+    name: company-python-nodeset
+    nodes:
+      - name: python-worker
+        label: company-python-worker
+
+# ============================================================
+# Sonar worker
+# ============================================================
+
+- nodeset:
+    name: company-sonar-nodeset
+    nodes:
+      - name: sonar-worker
+        label: company-sonar-worker
+
+# ============================================================
+# Security worker
+# ============================================================
+
+- nodeset:
+    name: company-security-nodeset
+    nodes:
+      - name: security-worker
+        label: company-security-worker
+
+# ============================================================
+# Integration worker
+# ============================================================
+
+- nodeset:
+    name: company-integration-nodeset
+    nodes:
+      - name: integration-worker
+        label: company-integration-worker

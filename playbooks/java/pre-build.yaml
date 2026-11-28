@@ -1,5 +1,5 @@
 - name: Java-specific preparation
-  hosts: localhost
+  hosts: all
   gather_facts: false
 
   tasks:

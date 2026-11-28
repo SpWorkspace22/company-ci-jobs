@@ -1,5 +1,5 @@
 - name: Simulate Node.js test pipeline
-  hosts: localhost
+  hosts: all
   gather_facts: false
 
   tasks:

@@ -1,5 +1,5 @@
 - name: Simulate application integration tests
-  hosts: localhost
+  hosts: all
   gather_facts: false
 
   tasks:

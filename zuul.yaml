@@ -69,11 +69,3 @@
       - nodejs-test
       - java-build
     run: playbooks/integration-test.yaml
-
-
-- job:
-    name: company-kubernetes-worker-smoke
-    parent: base
-    description: Verify that Zuul provisions and executes a job on an Ubuntu Jammy Kubernetes worker pod.
-    nodeset: company-kubernetes-smoke-nodeset
-    run: playbooks/kubernetes-worker-smoke.yaml

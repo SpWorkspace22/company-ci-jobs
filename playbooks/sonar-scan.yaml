@@ -1,5 +1,5 @@
 - name: Simulate company SonarQube code quality scan
-  hosts: localhost
+  hosts: all
   tasks:
     - name: Display scan starting message
       ansible.builtin.debug:
